@@ -1,0 +1,7 @@
+{
+  "python.defaultInterpreterPath": "C:/Users/Gebraheel/AppData/Local/Programs/Python/Python312/python.exe",
+  "python.analysis.extraPaths": [
+    "."
+  ],
+  "python.analysis.diagnosticMode": "workspace"
+}
